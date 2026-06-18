@@ -1,10 +1,20 @@
 from django.shortcuts import render,redirect
 from django.http import HttpResponse
+from django.core.mail import send_mail
+from django.conf import settings
 
 # Create your views here.
 
 def homepageview(request):
     return render(request, 'home.html')
+
+def mailsenddemo(request):
+    subject = 'Django Mail Demo'
+    message = ' Hello How are you ?'
+    email_from = settings.EMAIL_HOST_USER
+    recipient_list = ['dhruvi6002@gmail.com']  
+    send_mail( subject, message, email_from, recipient_list )
+    return HttpResponse("mail Sent") 
 
 def aboutpageview(request):
     return render(request, 'about.html')
@@ -54,6 +64,11 @@ def contactprocess(request):
                   {'mya':a,'myb':b,'myc':c,'myd':d,'mye':e,'myf':f,'myg':g,'myh':h})
 
 def loginpage(request):
+    subject = 'Django Mail Demo'
+    message = ' Hello How are you ?'
+    email_from = settings.EMAIL_HOST_USER
+    recipient_list = ['dhruvi6002@gmail.com']  
+    send_mail( subject, message, email_from, recipient_list )
     return render(request,'login.html')
 
 def loginprocess(request):
