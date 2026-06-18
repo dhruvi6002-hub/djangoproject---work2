@@ -1,0 +1,103 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<style> 
+    *{
+        font-family: "Robotoo", sans-serif;
+    }
+    .main{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .product{
+        background-color: bisque;
+        border: 1px solid black;
+        margin: 20px;
+        padding: 70px;
+        width: 210px;
+        height: 350px;
+        border-radius: 20px;
+    }
+    .product:hover{
+        box-shadow: 10px 10px 10px gray;
+    }
+    .btn{
+        background-color: white;
+        color: black;
+        border-radius: 20px;
+        width: 200px;
+        height: 25px;
+        border: 10px solid blue;
+    }
+    .btn:hover{
+        background-color: blue;
+        color: white;
+        border: 1px solid white;
+    }
+</style>
+</head>
+<body>
+    <h1>Shop page</h1>
+
+    <!--Content Start-->
+    <div class="main">
+        <!--Product Start-->
+        <div class="product">
+            <img src="{% static 'Laptop.webp' %}"/>
+            <h3>HP Victus 15-fa2197TX Intel Core i5 13th Gen Gaming Laptop</h3>
+            <p>₹90990</p>
+            <input type="button" class=""btn value="Buy Now"/>
+        </div>
+        <!--Product End-->
+        <!--Product Start-->
+        <div class="product">
+            <img src="{% static 'neo.webp' %}"/>
+            <h3>Apple MacBook Neo A18 Pro chip</h3>
+            <p>₹66490</p>
+            <input type="button" class=""btn value="Buy Now"/>
+        </div>
+        <!--Product End-->
+        <!--Product Start-->
+        <div class="product">
+            <img src="{% static 'Book6.webp' %}"/>
+            <h3>Galaxy Book6 Ultra</h3>
+            <p>₹125990</p>
+            <input type="button" class=""btn value="Buy Now"/>
+        </div>
+        <!--Product End-->
+        <!--Product Start-->
+        <div class="product">
+            <img src="{% static 's26.webp' %}"/>
+            <h3>Galaxy S26 Ultra</h3>
+            <p>₹150999</p>
+            <input type="button" class=""btn value="Buy Now"/>
+        </div>
+        <!--Product End-->
+        <!--Product Start-->
+        <div class="product">
+            <img src="{% static 'Laptop.webp' %}"/>
+            <h3>HP</h3>
+            <p>₹90990</p>
+            <input type="button" class=""btn value="Buy Now"/>
+        </div>
+        <!--Product End-->
+        <!--Product Start-->
+        <div class="product">
+            <img src="{% static 'Laptop.webp' %}"/>
+            <h3>HP</h3>
+            <p>₹90990</p>
+            <input type="button" class=""btn value="Buy Now"/>
+        </div>
+        <!--Product End-->
+    </div>
+    <!--Content End-->
+</body>
+</html>
