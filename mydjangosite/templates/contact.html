@@ -7,15 +7,12 @@
     <title>Document</title>
 </head>
 <body>
-    {% include 'menu.html' %}
-    <h1>Contact Page</h1>
+    <h1>Contact Us</h1>
     <form method="post" action="/contactprocess">
         {% csrf_token %}
-        English: <input type="number" min="1" max="100" name="txt1" required autocomplete="off"/>
-        Chemistry: <input type="number" min="1" max="100" name="txt2" required autocomplete="off"/>
-        Physics: <input type="number" min="1" max="100" name="txt3" required autocomplete="off"/>
-        Maths: <input type="number" min="1" max="100" name="txt4" required autocomplete="off"/>
-        Gujarati: <input type="number" min="1" max="100" name="txt5" required autocomplete="off"/>
+        Name:<input type="text" name="txt1"/><br/>
+        Mobile:<input type="text" name="txt2"/><br/>
+        Message:<input type="text" name="txt3"/><br/>
         <input type="submit"/>
     </form>
 </body>
