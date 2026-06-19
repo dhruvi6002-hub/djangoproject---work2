@@ -126,4 +126,7 @@ EMAIL_HOST = 'smtp.gmail.com'
 EMAIL_USE_TLS = True
 EMAIL_PORT = 587
 EMAIL_HOST_USER = 'dhruvi6002@gmail.com'
-EMAIL_HOST_PASSWORD = 'nghl vycm jkxb unzg'
+EMAIL_HOST_PASSWORD = 'ipte xqlg ywcz bcvq'
+
+MEDIA_URL = '/media/'
+MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
